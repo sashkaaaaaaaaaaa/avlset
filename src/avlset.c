@@ -9,9 +9,7 @@ typedef struct Node {
 } Node;
 
 struct AvlSet {
-    /* TODO: Выбрать представление и инварианты. */
     Node *root;
-    unsigned char placeholder;
 };
 
 static int height(const Node *n) {
